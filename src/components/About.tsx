@@ -115,7 +115,7 @@ export default function About() {
               I am a FinTech Developer and Engineering professional currently based at Duke University. My work focuses on building robust, scalable financial infrastructure that leverages the best of both traditional banking and blockchain innovation.
             </p>
             <p>
-              With a background as a Chinese Equity Market Strategist at Changjiang Securities, I bring over 5 years of analytical experience to my engineering practice. I specialize in quantitative analysis, algorithmic trading strategies, and secure payment gateway integration.
+              With a background as a Chinese Equity Market Strategist, I bring over 5 years of analytical experience to my engineering practice. I specialize in quantitative analysis, algorithmic trading strategies, and secure payment gateway integration.
             </p>
             <p>
               I have had the privilege of speaking at Harvard and Columbia, sharing insights on the evolving landscape of global finance. My mission is to engineer systems that are not only technically sound but also financially resilient.
